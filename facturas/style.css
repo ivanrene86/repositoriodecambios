@@ -1,0 +1,300 @@
+body {
+  background: #e5e7eb;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  color: #222;
+}
+
+.invoice-container {
+  background: #fff;
+  max-width: 900px;
+  margin: 32px auto;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.invoice-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: space-between;
+  padding: 32px 32px 16px 32px;
+  background: #212b48;
+  border: 1.5px solid #e5e7eb;
+  align-items: center;
+  height: 50%S;
+}
+
+.logo-section {
+  align-items: center;
+  gap: 18px;
+  height: 10vw;
+}
+.logo-box {
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 3px solid #424935;
+  border-radius: 7px;
+  box-sizing: border-box;
+}
+.company-name {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #353849;
+  line-height: 1.1;
+}
+.company-tag {
+  font-size: 0.93rem;
+  color: #777c93;
+  opacity: 0.55;
+  margin-top: 2px;
+}
+
+.invoice-title {
+  color: #000000;
+  background: #ffffff;
+  font-size: 1.35rem;
+  letter-spacing: 0.18em;
+  border-radius: 6px;
+  font-weight: bold;
+  width: 100%;
+  height: 100%;
+}
+.notes{
+    font-size: 35px;
+}
+.text{
+    font-size: 15px;
+}
+.titulo{
+    font-size: 60px;
+}
+.hija1{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+.invoice-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 0px;
+  background: #fff;
+}
+
+.invoice-left {
+  padding: 28px 26px 26px 32px;
+  background: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  border-right: 1.5px solid #e5e7eb;
+}
+
+.notes-section, .invoice-to, .terms-section, .payment-method-section {
+  margin-bottom: 14px;
+}
+
+.notes-title, .to-title, .terms-title, .payment-title {
+  font-weight: bold;
+  font-size: 1.01rem;
+  color: #353849;
+  margin-bottom: 3px;
+}
+.notes-text, .terms-text, .to-address {
+  font-size: 0.97rem;
+  color: #666a7f;
+  opacity: 0.85;
+}
+.notes-text{
+    text-align: left;
+
+}
+.law-row{
+   font-size: 0.97rem;
+  color: #353849;
+  
+  margin-bottom: 20px; ;
+  text-align: right; 
+}
+.contenedor{
+    height: 50%;
+   
+}
+.to-name {
+  font-weight: bold;
+  font-size: 1.04rem;
+  margin-bottom: 2px;
+}
+
+.products-section {
+  margin-top: 5px;
+  margin-bottom: 14px;
+}
+.products-header, .product-row {
+  display: grid;
+  grid-template-columns: 32px 1fr 80px;
+  gap: 0px 14px;
+  align-items: center;
+}
+.products-header {
+  font-weight: bold;
+  color: #2b3050;
+  border-bottom: 1.5px solid #e5e7eb;
+  padding-bottom: 3px;
+  font-size: 0.99rem;
+}
+.product-row {
+  font-size: 0.97rem;
+  color: #2c3463;
+  padding: 4px 0;
+}
+
+.payment-options {
+  display: flex;
+  gap: 14px;
+  font-size: 0.97rem;
+  margin-bottom: 6px;
+}
+.payment-details {
+  font-size: 0.93rem;
+  color: #dfe1e8;
+}
+.obfuscated {
+  letter-spacing: 2px;
+  color: #bbbbbb;
+}
+
+.invoice-right {
+  background: #3b4c81;
+  color: #fff;
+  padding: 0 0 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 320px;
+}
+
+.sidebox {
+  padding: 30px 30px 0 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background-color: #0f2c4a;
+}
+
+.side-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.01rem;
+  margin-top: 5px;
+  color: #f1f1f1;
+  padding: 20px;
+}
+.side-row span:first-child {
+  color: #ebecf2;
+}
+.side-row.total {
+  font-weight: bold;
+  font-size: 1.13rem;
+  color: #2a395e;
+  margin-top: 9px;
+  margin-bottom: 15px;
+}
+hr {
+  margin: 12px 0;
+  border: none;
+  border-top: 1px solid #131930;
+}
+
+.signature-box {
+  margin: 55px 28px 18px 32px;
+  padding-top: 20px;
+  border-top: 2px solid #1a2243;
+  color: #b8bac9;
+  text-align: right;
+  font-size: 1.1rem;
+  letter-spacing: 0.15em;
+}
+
+
+
+@media (max-width: 768px) {
+  .invoice-container {
+    margin: 16px;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .invoice-main {
+    grid-template-columns: 1fr;
+  }
+
+  .invoice-left {
+    padding: 20px;
+    border-right: none;
+    border-bottom: 1.5px solid #e5e7eb;
+  }
+
+  .invoice-right {
+    padding: 20px;
+    min-width: unset;
+  }
+}
+
+@media (max-width: 480px) {
+  .hija1 {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .products-header,
+  .product-row {
+    grid-template-columns: 20px 1fr 60px;
+    gap: 8px;
+  }
+
+  .notes,
+  .titulo {
+    font-size: 24px;
+  }
+
+  .text,
+  .notes-text,
+  .to-address,
+  .terms-text,
+  .payment-options,
+  .payment-details,
+  .side-row,
+  .law-row {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 300px) {
+  body {
+    font-size: 14px;
+  }
+
+  .invoice-container {
+    margin: 8px;
+  }
+
+  .notes,
+  .titulo {
+    font-size: 20px;
+  }
+
+  .products-header,
+  .product-row {
+    grid-template-columns: 15px 1fr 50px;
+    gap: 5px;
+  }
+
+  .signature-box {
+    margin: 30px 15px 15px 15px;
+    font-size: 0.9rem;
+  }
+}
